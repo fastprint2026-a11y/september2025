@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crypto Scanner Pro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Crypto Market Scanner</h1>
+    <button id="scanBtn">Mulai Scan</button>
+    <div id="settings">
+      <label>Top N Coin:
+        <input type="number" id="topN" value="50" min="1" max="300">
+      </label>
+      <label>Timeframe:
+        <select id="timeframe">
+          <option value="15m">15m</option>
+          <option value="1h">1h</option>
+          <option value="4h">4h</option>
+          <option value="1d">1D</option>
+        </select>
+      </label>
+    </div>
+  </header>
+  <main>
+    <table id="resultTable">
+      <thead>
+        <tr>
+          <th>Pair</th>
+          <th>Harga</th>
+          <th>Sinyal</th>
+          <th>Confidence</th>
+          <th>TP1</th>
+          <th>TP2</th>
+          <th>TP3</th>
+          <th>SL</th>
+          <th>Detail</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    <div id="detailModal" class="modal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <div id="detailContent"></div>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <p>CREATE BY ZAIN.NET | <a href="https://wa.me/6285231176597" target="_blank">WA 085231176597</a></p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
